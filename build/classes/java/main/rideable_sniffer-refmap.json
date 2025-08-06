@@ -1,0 +1,18 @@
+{
+  "mappings": {
+    "com/zhengzhengyiyi/mixin/SnifferEntityMixin": {
+      "<init>": "Lnet/minecraft/class_8153;<init>(Lnet/minecraft/class_1299;Lnet/minecraft/class_1937;)V",
+      "interactMob": "Lnet/minecraft/class_8153;method_5992(Lnet/minecraft/class_1657;Lnet/minecraft/class_1268;)Lnet/minecraft/class_1269;",
+      "tick": "Lnet/minecraft/class_8153;method_5773()V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "com/zhengzhengyiyi/mixin/SnifferEntityMixin": {
+        "<init>": "Lnet/minecraft/class_8153;<init>(Lnet/minecraft/class_1299;Lnet/minecraft/class_1937;)V",
+        "interactMob": "Lnet/minecraft/class_8153;method_5992(Lnet/minecraft/class_1657;Lnet/minecraft/class_1268;)Lnet/minecraft/class_1269;",
+        "tick": "Lnet/minecraft/class_8153;method_5773()V"
+      }
+    }
+  }
+}

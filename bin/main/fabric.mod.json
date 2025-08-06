@@ -1,0 +1,20 @@
+{
+    "schemaVersion": 1,
+    "id": "my_mod",
+    "version": "1.0.0",
+    "name": "My Mod",
+    "entrypoints": {
+        "main": [
+            "com.my_mod.Main"
+        ]
+    },
+    "contact": {
+        "homepage": "https://github.com/zhengzhengyiyi",
+        "sources": "https://github.com/zhengzhengyiyi"
+    },
+    "depends": {
+        "fabricloader": ">=0.14.21",
+        "minecraft": "1.20.1",
+        "fabric-api": "*"
+    }
+}
